@@ -1,0 +1,30 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment(s)
+venv/
+*.env
+
+# Vi(m), IntelliJ, vs code
+*.swp
+*.swo
+*.idea/
+.vscode/
+
+# Databases
+*.db
+
+# Logs
+*.log
+
+# Compiled PDFs, LaTeX temp files
+*.aux
+*.log
+*.out
+*.toc
+*.pdf
+
+# MacOS / Windows, just in case...
+.DS_Store
+Thumbs.db
