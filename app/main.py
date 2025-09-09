@@ -3,7 +3,7 @@
 # IMPORTS
 import webbrowser
 
-from flask import Flask
+from flask import Flask, render_template
 
 
 # PREPARATIONS
@@ -13,7 +13,7 @@ app = Flask(__name__)
 
 @app.route("/")  # standard route http://127.0.0.1:5000/
 def index():
-    return "Hello! This will soon be ElReX!"
+    return render_template("index.html")
 
 
 # MAIN
